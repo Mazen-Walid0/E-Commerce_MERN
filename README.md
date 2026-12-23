@@ -37,8 +37,8 @@ not contain values that are committed or shared publicly.
 ```env
 PORT=3001
 NODE_ENV=development
-MONGO_URI=mongodb://127.0.0.1:27017/ecommerce_db
-JWT_SECRET=replace_with_a_strong_secret
+MONGO_URI=mongodb://127.0.0.1:27017/ecommerce
+JWT_SECRET=a7e46efd15a0882e77b62dbdcf7a6b936f81705777b288c2d8a0cb80e20b7f858a01f0bb081b75023cbb7c9ef7dea5a40f94a545d02173ab6a614100e2ce546f
 JWT_EXPIRES_IN=48h
 ```
 
